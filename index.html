@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bài đọc song ngữ</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  background-color: #ffd6ba;
+  padding: 15px;
+  color: #7a4e3e;
+}
+
+.header-left {
+  position: absolute;
+  left: 15px;
+}
+
+.header-left a {
+  text-decoration: none;
+  color: #7a4e3e;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.header-left a:hover {
+  color: #ff6b6b;
+}
+
+.header-center {
+  font-size: 26px;
+  text-align: center;
+}
+
+body {
+  font-family: Arial;
+  background-color: #fff8f0;
+  margin: 0;
+  text-align: center;
+}
+
+/* HEADER */
+header {
+  background-color: #ffd6ba;
+  padding: 15px;
+  color: #7a4e3e;
+}
+
+.header-center {
+  font-size: 28px;
+}
+
+/* BUTTON */
+.controls {
+  margin: 20px;
+}
+
+button {
+  padding: 10px 16px;
+  margin: 5px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: #a0e7e5;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #ffb3ba;
+}
+
+/* CONTENT */
+.container {
+  width: 80%;
+  margin: auto;
+  text-align: left;
+  font-size: 22px;
+}
+
+.pair {
+  margin-bottom: 12px;
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.pair.active {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  transform: scale(1.02);
+}
+
+/* EN */
+.en {
+  background: #d8f3dc;
+  padding: 12px;
+}
+
+/* VI */
+.vi {
+  background: #e3fdfd;
+  padding: 12px;
+  font-style: italic;
+  display: none;
+}
+
+/* footer */
+footer {
+  margin-top: 30px;
+  padding: 20px;
+  background: #fff0e1;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="header-left">
+    <a href="https://ketng91.github.io/khoathpt_Luyendocsongngu/#">
+      <i class="fa-solid fa-house"></i> Home
+    </a>
+  </div>
+
+  <div class="header-center">
+    LUYỆN ĐỌC DỊCH - Body clock
+  </div>
+</header>
+
+<div class="controls">
+  <button onclick="autoPlay()">▶ Auto đọc</button>
+  <button onclick="stopAuto()">⏹ Dừng</button>
+
+<button onclick="toggleAllVI()" id="toggleBtn">Hiện bản dịch</button>
+</div>
+
+<div class="container">
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">For decades, the "body clock" was seen as a minor part of medical science, often dismissed as just the cause of jet lag.</div>
+  <div class="vi">(Trong nhiều thập kỷ, “đồng hồ sinh học” được xem là một phần nhỏ của y học, thường bị coi nhẹ như chỉ là nguyên nhân gây lệch múi giờ.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">However, recent studies in chronobiology have revealed a more important reality: nearly every cell in our bodies follows a strict 24-hour cycle.</div>
+  <div class="vi">(Tuy nhiên, các nghiên cứu gần đây trong lĩnh vực nhịp sinh học đã chỉ ra một thực tế quan trọng hơn: gần như mọi tế bào trong cơ thể chúng ta đều tuân theo một chu kỳ 24 giờ nghiêm ngặt.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">This circadian system, managed by a "master clock" in the brain, not only regulates sleep; it also controls metabolism, hormone levels, and immune responses.</div>
+  <div class="vi">(Hệ thống nhịp sinh học này, được điều khiển bởi một “đồng hồ chủ” trong não, không chỉ điều chỉnh giấc ngủ mà còn kiểm soát quá trình trao đổi chất, mức hormone và phản ứng miễn dịch.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">In our modern world, this natural rhythm faces threats from artificial lighting and irregular lifestyle habits.</div>
+  <div class="vi">(Trong thế giới hiện đại, nhịp sinh học tự nhiên này đang bị đe dọa bởi ánh sáng nhân tạo và lối sống không điều độ.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">The consequences of circadian misalignment—the gap between our internal biological time and external social schedules—are serious.</div>
+  <div class="vi">(Hậu quả của sự lệch nhịp sinh học—khoảng cách giữa thời gian sinh học bên trong và lịch trình xã hội bên ngoài—là rất nghiêm trọng.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">The chronic disruption of circadian cycles, common among shift workers and those using screens late at night, has been linked to a multitude of health issues, including Type 2 diabetes and obesity.</div>
+  <div class="vi">(Sự gián đoạn mãn tính của chu kỳ sinh học, phổ biến ở người làm ca và những người sử dụng màn hình vào đêm khuya, có liên quan đến nhiều vấn đề sức khỏe, bao gồm tiểu đường type 2 và béo phì.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">Eating or exercising out of sync with metabolic peaks reduces nutrient efficiency.</div>
+  <div class="vi">(Ăn uống hoặc tập luyện không đồng bộ với các thời điểm trao đổi chất cao nhất sẽ làm giảm hiệu quả hấp thụ dinh dưỡng.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">This shows that timing—not just diet—shapes long-term health.</div>
+  <div class="vi">(Điều này cho thấy thời điểm—không chỉ chế độ ăn—định hình sức khỏe lâu dài.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">Furthermore, there is a bidirectional relationship between circadian health and mental well-being.</div>
+  <div class="vi">(Hơn nữa, tồn tại mối quan hệ hai chiều giữa sức khỏe nhịp sinh học và sức khỏe tinh thần.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">Disruptions in sleep cycles are often signs of coming depressive episodes, while stabilizing these rhythms can make psychiatric treatments more effective.</div>
+  <div class="vi">(Sự gián đoạn chu kỳ giấc ngủ thường là dấu hiệu của các đợt trầm cảm sắp xảy ra, trong khi việc ổn định các nhịp này có thể làm cho việc điều trị tâm lý hiệu quả hơn.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">Even the brain's cleaning system, which flushes out waste, works mainly during deep sleep to remove toxic proteins linked to brain diseases.</div>
+  <div class="vi">(Ngay cả hệ thống “làm sạch” của não, vốn loại bỏ chất thải, cũng hoạt động chủ yếu trong giấc ngủ sâu để loại bỏ các protein độc hại liên quan đến bệnh não.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">Ignoring our internal timing not only causes fatigue but also gradually harms neurological health.</div>
+  <div class="vi">(Việc bỏ qua nhịp sinh học bên trong không chỉ gây mệt mỏi mà còn dần làm tổn hại sức khỏe thần kinh.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">Solving this crisis requires a change in how we design our cities and daily lives.</div>
+  <div class="vi">(Giải quyết vấn đề này đòi hỏi phải thay đổi cách chúng ta thiết kế thành phố và cuộc sống hằng ngày.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">Experts suggest using "circadian-friendly" lighting in offices and schools to mimic natural sunlight, supporting alertness during the day while reducing sleep interference at night.</div>
+  <div class="vi">(Các chuyên gia đề xuất sử dụng ánh sáng “thân thiện với nhịp sinh học” trong văn phòng và trường học để mô phỏng ánh sáng tự nhiên, giúp tỉnh táo vào ban ngày và giảm ảnh hưởng đến giấc ngủ vào ban đêm.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">Individually, learning how to align habits with biological peaks is becoming a vital life skill.</div>
+  <div class="vi">(Về mặt cá nhân, việc học cách điều chỉnh thói quen theo các thời điểm sinh học tối ưu đang trở thành một kỹ năng sống quan trọng.)</div>
+</div>
+
+<div class="pair" onclick="toggleVI(this)">
+  <div class="en">A healthy society should learn to honor the ancient rhythms hardwired into our DNA.</div>
+  <div class="vi">(Một xã hội khỏe mạnh nên học cách tôn trọng những nhịp điệu cổ xưa đã được “lập trình sẵn” trong DNA của chúng ta.)</div>
+</div>
+
+</div>
+<footer>© Lớp Anh thầy Kết</footer>
+
+<script>
+let showAll = false;
+
+function toggleAllVI() {
+  const viList = document.querySelectorAll('.vi');
+  const btn = document.getElementById('toggleBtn');
+
+  showAll = !showAll;
+
+  viList.forEach(v => {
+    v.style.display = showAll ? 'block' : 'none';
+  });
+
+  btn.innerText = showAll ? 'Ẩn bản dịch' : 'Hiện bản dịch';
+}
+
+/* ===== TOGGLE DỊCH TỪNG CÂU ===== */
+function toggleVI(el) {
+  const vi = el.querySelector('.vi');
+  vi.style.display = (vi.style.display === 'block') ? 'none' : 'block';
+}
+
+/* ===== SPEECH ===== */
+function speak(text) {
+  const utter = new SpeechSynthesisUtterance(text);
+  utter.lang = 'en-US';
+  utter.rate = 0.9;
+  speechSynthesis.speak(utter);
+}
+
+/* DOUBLE CLICK ĐỂ NGHE */
+document.querySelectorAll('.pair').forEach(pair => {
+  pair.addEventListener('dblclick', () => {
+    const text = pair.querySelector('.en').innerText;
+    speechSynthesis.cancel();
+    speak(text);
+  });
+});
+
+/* ===== AUTO ĐỌC ===== */
+let index = 0;
+let interval;
+
+function autoPlay() {
+  const pairs = document.querySelectorAll('.pair');
+  index = 0;
+
+  speechSynthesis.cancel();
+
+  interval = setInterval(() => {
+    if (index >= pairs.length) {
+      clearInterval(interval);
+      return;
+    }
+
+    const text = pairs[index].querySelector('.en').innerText;
+    speak(text);
+
+    index++;
+  }, 3500);
+}
+
+function stopAuto() {
+  clearInterval(interval);
+  speechSynthesis.cancel();
+}
+</script>
+
+</body>
+</html>
